@@ -81,7 +81,7 @@ export default function FeaturedDrinks() {
                         const target = e.currentTarget as HTMLImageElement;
                         target.onerror = null;
                         if (!target.src.includes('waffle_strawberry')) {
-                          target.src = '/resources/images/waffle_strawberry.jpg';
+                          target.src = '/resources/images/waffle-strawberry.png';
                         }
                       }}
                     />

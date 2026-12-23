@@ -86,7 +86,7 @@ export default function WaffleCraftVideo() {
                 playsInline
                 controls 
                 preload="metadata"
-                poster="/resources/images/waffle_strawberry.jpg"
+                poster="/resources/images/waffle-strawberry.png"
                 className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
               >
                 {/* Local Video Resource from public/resources */}
