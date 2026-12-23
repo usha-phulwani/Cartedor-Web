@@ -1,0 +1,6 @@
+{
+  "name": "Carte D'Or Café Scoops",
+  "description": "Gelateria Carte D'Or Café Scoops — ice cream, desserts, coffee & more in Puerto Del Carmen, Lanzarote",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

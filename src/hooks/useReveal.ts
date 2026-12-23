@@ -13,6 +13,7 @@ export function useReveal<T extends HTMLElement = HTMLDivElement>(opts?: Interse
     );
     io.observe(el);
     return () => io.disconnect();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
   return { ref, visible };

@@ -12,23 +12,17 @@
   --text-muted:#7A5C40;
   --border:    rgba(212,175,55,0.25);
 }
-.dark {
-  --bg:        #1C1208;
-  --bg-soft:   #251A0C;
-  --surface:   #2A1A0A;
-  --text:      #FFF8EE;
-  --text-muted:#C9A87A;
-  --border:    rgba(212,175,55,0.30);
-}
 
-html { scroll-behavior: smooth; }
+html { 
+  scroll-behavior: smooth;
+  background-color: #FFFDF9;
+}
 
 body {
   background-color: var(--bg);
   color: var(--text);
   font-family: 'Inter', system-ui, sans-serif;
   overflow-x: hidden;
-  transition: background-color 0.35s, color 0.35s;
 }
 
 ::selection { background: #D4AF37; color: #2A1A0A; }
@@ -47,33 +41,30 @@ body {
   .reveal.is-visible { opacity: 1; transform: translateY(0); }
 
   .glass {
-    background: rgba(255,253,249,0.76);
+    background: rgba(255, 253, 249, 0.88);
     backdrop-filter: blur(16px) saturate(160%);
     -webkit-backdrop-filter: blur(16px) saturate(160%);
-  }
-  .dark .glass {
-    background: rgba(28,18,8,0.76);
   }
 
   .section-badge {
     @apply inline-flex items-center gap-2 rounded-full border border-gold-400/40
            bg-gold-400/10 px-4 py-1.5 text-xs font-semibold uppercase tracking-[0.18em]
-           text-gold-600 dark:text-gold-300;
+           text-gold-600;
   }
   .section-heading {
     @apply mt-4 font-serif text-3xl sm:text-4xl lg:text-5xl font-bold
-           text-choc-900 dark:text-cream-50;
+           text-choc-900;
   }
   .section-sub {
-    @apply mt-4 text-choc-700/70 dark:text-cream-100/70 leading-relaxed max-w-xl mx-auto;
+    @apply mt-4 text-choc-700/80 leading-relaxed max-w-xl mx-auto text-base sm:text-lg;
   }
 
   .card {
-    @apply rounded-2xl border border-gold-400/20 bg-white dark:bg-choc-900/60 shadow-sm;
+    @apply rounded-2xl border border-gold-400/20 bg-white/90 shadow-sm transition-all duration-300;
   }
   .price-pill {
     @apply rounded-full bg-gold-400/15 px-3 py-0.5 text-sm font-semibold
-           text-gold-600 dark:text-gold-300 whitespace-nowrap;
+           text-gold-600 whitespace-nowrap;
   }
 }
 
