@@ -131,10 +131,7 @@ export default function ReviewVideoSlideshow() {
               {/* Top Controls Bar */}
               <div className="flex items-center justify-between text-white font-sans">
                 <div className="flex items-center gap-2 rounded-full bg-choc-900/80 backdrop-blur-md px-3 py-1 border border-white/10 text-xs font-semibold shadow-md">
-                  <span className="h-2 w-2 rounded-full bg-red-500 animate-pulse" />
-                  <span className="uppercase tracking-wider text-[10px] font-bold text-gold-300">
-                    Continuous Reel
-                  </span>
+                  <span className="h-2 w-2 rounded-full bg-red-500 animate-pulse" />                  
                 </div>
 
                 <div className="flex items-center gap-2 rounded-full bg-choc-900/80 backdrop-blur-md px-3 py-1 border border-white/10 text-xs font-mono text-cream-100 shadow-md">
