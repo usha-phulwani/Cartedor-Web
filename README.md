@@ -4,6 +4,14 @@ A responsive, multilingual business website for Gelateria Carte D'Or Café Scoop
 
 **[Visit the published website](https://scoopswebsite.lanzarote.workers.dev/)**
 
+## Screenshots
+
+![Carte D’Or Café Scoops website — screenshot 1](./carteweb-screenshot.png)
+
+![Carte D’Or Café Scoops website — screenshot 2](./carteweb-screenshot2.png)
+
+![Carte D’Or Café Scoops website — screenshot 3](./carteweb-screenshot3.png)
+
 ## Project overview
 
 This independent application project combines a branded customer-facing website with interactive menu browsing, localized content, and multimedia product presentation. It complements the separate [ScoopsMenu digital menu project](https://github.com/usha-phulwani/ScoopsMenu).
